@@ -1,0 +1,4 @@
+/mnt/d1/pool/sun/liuluchang/cosmic_data/clas_top20/1000gene/final_unique_results/site_freq/sitefreq.sh
+
+高频率位点
+awk '$2>=2' biliary_tract_carcinama.freq.tsv|sort -k2,2nr
